@@ -81,9 +81,11 @@ To test the system, please use the following credentials:
 
     happy path + failure path
    
-   1.Happ path for registration seccessful:<img width="911" height="414" alt="Screenshot 2026-12-01 184645" src="https://github.com/user-attachments/assets/22b09ba3-bdac-4874-aba9-931efaf538c9" />
+   1.Happ path for registration seccessful:<img width="911" height="414" alt="Screenshot 2026-12-01 184645" src="https://github.com/user-attachments/assets/fddaa0fd-f9d8-4393-97f9-64244ca4446c" />
+
    
-   2.Happ path for login successful:<img width="933" height="486" alt="Screenshot 2026-12-01 184708" src="https://github.com/user-attachments/assets/9b0e3b21-6272-434c-90b3-1b503b098b29" />
+   2.Happ path for login successful:<img width="933" height="486" alt="Screenshot 2026-12-01 184708" src="https://github.com/user-attachments/assets/cb40f865-1358-4d06-87c7-5dac5342a2db" />
+
    
    3.Happy path for car added successful:<img width="936" height="392" alt="Screenshot 2026-11-24 112435" src="https://github.com/user-attachments/assets/0214ef0c-e22a-41f3-897e-2b6cf5019bd9" />
 
@@ -106,7 +108,8 @@ To test the system, please use the following credentials:
 9.Failure path for invalid email:<img width="953" height="436" alt="Screenshot 2026-11-24 111951" src="https://github.com/user-attachments/assets/a8bfda1b-5622-47e3-b873-f84e3f13dcd6" />
 
 
-10.Failure path for missing code in Enqiry.php file: <img width="954" height="107" alt="Screenshot 2026-12-01 171050" src="https://github.com/user-attachments/assets/53d49ef4-a87a-48d1-8d80-514c34c38862" />
+10.Failure path for missing code in Enqiry.php file: <img width="954" height="107" alt="Screenshot 2026-12-01 171050" src="https://github.com/user-attachments/assets/76ed3d96-072b-4810-bfc5-f0cc7e440218" />
+
 
 11.Failure path for missing code in sign in error :10.Failure path for missing code in Enqiry.php file:
 
