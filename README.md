@@ -68,11 +68,48 @@ To test the system, please use the following credentials:
 
 | Role | Email | Password |
 |------|-------|----------|
-| **Admin** |uwajenezafabien111@gmail.com | sangano12@@|
-| **Seller** | nsengimana12@gmail.com  | eric12@@  |
-| **Buyer** | fabienuwajeneza0@gmail.com |sangano12@@  |
+| **Admin** |uwajenezafabien111@gmail.com | sangano12@@ |
+| **Seller** |  nsengimana12@gmail.com | eric12@@  |
+| **Buyer** | fabienuwajeneza0@gmail.com | sangano12@@ |
 
 ### Testing Guide:
 1. **Admin:** Log in to view the dashboard, manage users, cars, enquiries, and moderate reports.
 2. **Seller:** Log in to add a new car, edit your cars, or view enquiries for your cars.
 3. **Buyer:** Log in to browse cars, submit an enquiry, or report a suspicious listing.
+
+   
+
+    happy path + failure path
+   
+   1.Happ path for registration seccessful:<img width="911" height="414" alt="Screenshot 2026-12-01 184645" src="https://github.com/user-attachments/assets/22b09ba3-bdac-4874-aba9-931efaf538c9" />
+   
+   2.Happ path for login successful:<img width="933" height="486" alt="Screenshot 2026-12-01 184708" src="https://github.com/user-attachments/assets/9b0e3b21-6272-434c-90b3-1b503b098b29" />
+   
+   3.Happy path for car added successful:<img width="936" height="392" alt="Screenshot 2026-11-24 112435" src="https://github.com/user-attachments/assets/2e37c198-dae1-40e0-9f71-d29132e84d1d" />
+
+4.Happy path for send enquiry successful:<img width="938" height="440" alt="Screenshot 2026-11-24 113436" src="https://github.com/user-attachments/assets/1e8b6c4e-10aa-4094-95cf-daf4f950edb8" />
+
+5.Failure path for css is not appear: <img width="361" height="440" alt="Screenshot 2026-11-21 205505" src="https://github.com/user-attachments/assets/17e0e17f-1162-4652-84dc-35d96a43e9f7" />
+
+6.Failure path for missing in login.php:<img width="941" height="244" alt="Screenshot 2026-11-24 104740" src="https://github.com/user-attachments/assets/8601401b-e509-473e-96b6-3ece48d31a8f" />
+
+7.Failure path of missing in browse.php file:<img width="861" height="250" alt="Screenshot 2026-11-24 105857" src="https://github.com/user-attachments/assets/32062ccc-89b0-4b56-ba7b-c763c7c6c5ab" />
+
+8.Failure path for Email already registed: <img width="954" height="461" alt="Screenshot 2026-11-24 111830" src="https://github.com/user-attachments/assets/0ac39e47-75f0-47d3-847f-b08b948478cf" />
+
+9.Failure path for invalid email: <img width="954" height="461" alt="Screenshot 2026-11-24 111830" src="https://github.com/user-attachments/assets/9d05714b-a586-4994-9f99-95c930c20c39" />
+
+10.Failure path for missing code in Enqiry.php file: <img width="954" height="107" alt="Screenshot 2026-12-01 171050" src="https://github.com/user-attachments/assets/53d49ef4-a87a-48d1-8d80-514c34c38862" />
+
+
+
+
+
+
+
+   
+   
+
+
+   
+
