@@ -111,7 +111,8 @@ To test the system, please use the following credentials:
 10.Failure path for missing code in Enqiry.php file: <img width="954" height="107" alt="Screenshot 2026-12-01 171050" src="https://github.com/user-attachments/assets/76ed3d96-072b-4810-bfc5-f0cc7e440218" />
 
 
-11.Failure path for missing code in sign in error :10.Failure path for missing code in Enqiry.php file:
+11.Failure path for missing code in sign in error :<img width="959" height="121" alt="Screenshot 2026-12-01 171121" src="https://github.com/user-attachments/assets/6aa11c35-5464-43a5-8ecb-35d55d210382" />
+
 
 
 
