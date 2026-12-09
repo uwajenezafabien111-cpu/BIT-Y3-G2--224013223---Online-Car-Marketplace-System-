@@ -89,17 +89,23 @@ To test the system, please use the following credentials:
 
 4.Happy path for send enquiry successful:<img width="938" height="440" alt="Screenshot 2026-11-24 113436" src="https://github.com/user-attachments/assets/1e8b6c4e-10aa-4094-95cf-daf4f950edb8" />
 
-5.Failure path for css is not appear: <img width="361" height="440" alt="Screenshot 2026-11-21 205505" src="https://github.com/user-attachments/assets/17e0e17f-1162-4652-84dc-35d96a43e9f7" />
+5.Failure path for css is not appear: <img width="361" height="440" alt="Screenshot 2026-11-21 205505" src="https://github.com/user-attachments/assets/a54464fc-45dc-4e88-b6e2-adb73b7c68db" />
+
 
 6.Failure path for missing in login.php:<img width="941" height="244" alt="Screenshot 2026-11-24 104740" src="https://github.com/user-attachments/assets/8601401b-e509-473e-96b6-3ece48d31a8f" />
 
-7.Failure path of missing in browse.php file:<img width="861" height="250" alt="Screenshot 2026-11-24 105857" src="https://github.com/user-attachments/assets/32062ccc-89b0-4b56-ba7b-c763c7c6c5ab" />
+7.Failure path of missing in browse.php file:<img width="861" height="250" alt="Screenshot 2026-11-24 105857" src="https://github.com/user-attachments/assets/96e94f51-e39e-4eda-9aa8-eb77cd970dc6" />
 
-8.Failure path for Email already registed: <img width="954" height="461" alt="Screenshot 2026-11-24 111830" src="https://github.com/user-attachments/assets/0ac39e47-75f0-47d3-847f-b08b948478cf" />
 
-9.Failure path for invalid email: <img width="954" height="461" alt="Screenshot 2026-11-24 111830" src="https://github.com/user-attachments/assets/9d05714b-a586-4994-9f99-95c930c20c39" />
+8.Failure path for Email already registed:<img width="954" height="461" alt="Screenshot 2026-11-24 111830" src="https://github.com/user-attachments/assets/5022a16c-9014-45ea-aef1-534402fce052" />
+
+
+9.Failure path for invalid email:<img width="953" height="436" alt="Screenshot 2026-11-24 111951" src="https://github.com/user-attachments/assets/a8bfda1b-5622-47e3-b873-f84e3f13dcd6" />
+
 
 10.Failure path for missing code in Enqiry.php file: <img width="954" height="107" alt="Screenshot 2026-12-01 171050" src="https://github.com/user-attachments/assets/53d49ef4-a87a-48d1-8d80-514c34c38862" />
+
+11.Failure path for missing code in sign in error :10.Failure path for missing code in Enqiry.php file:
 
 
 
