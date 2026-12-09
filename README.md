@@ -85,14 +85,17 @@ To test the system, please use the following credentials:
    
    2.Happ path for login successful:<img width="933" height="486" alt="Screenshot 2026-12-01 184708" src="https://github.com/user-attachments/assets/9b0e3b21-6272-434c-90b3-1b503b098b29" />
    
-   3.Happy path for car added successful:<img width="936" height="392" alt="Screenshot 2026-11-24 112435" src="https://github.com/user-attachments/assets/2e37c198-dae1-40e0-9f71-d29132e84d1d" />
+   3.Happy path for car added successful:<img width="936" height="392" alt="Screenshot 2026-11-24 112435" src="https://github.com/user-attachments/assets/0214ef0c-e22a-41f3-897e-2b6cf5019bd9" />
 
-4.Happy path for send enquiry successful:<img width="938" height="440" alt="Screenshot 2026-11-24 113436" src="https://github.com/user-attachments/assets/1e8b6c4e-10aa-4094-95cf-daf4f950edb8" />
+
+4.Happy path for send enquiry successful:<img width="938" height="440" alt="Screenshot 2026-11-24 113436" src="https://github.com/user-attachments/assets/def0f860-bd5c-4af9-9d4b-5e221255e8bf" />
+
 
 5.Failure path for css is not appear: <img width="361" height="440" alt="Screenshot 2026-11-21 205505" src="https://github.com/user-attachments/assets/a54464fc-45dc-4e88-b6e2-adb73b7c68db" />
 
 
-6.Failure path for missing in login.php:<img width="941" height="244" alt="Screenshot 2026-11-24 104740" src="https://github.com/user-attachments/assets/8601401b-e509-473e-96b6-3ece48d31a8f" />
+6.Failure path for missing in login.php:<img width="816" height="365" alt="Screenshot 2026-11-25 120847" src="https://github.com/user-attachments/assets/a2d807b6-d99d-4601-8939-a05a10a8ccf2" />
+
 
 7.Failure path of missing in browse.php file:<img width="861" height="250" alt="Screenshot 2026-11-24 105857" src="https://github.com/user-attachments/assets/96e94f51-e39e-4eda-9aa8-eb77cd970dc6" />
 
